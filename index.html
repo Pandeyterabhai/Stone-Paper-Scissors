@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stone, Paper, Scissors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="table">
+  <p class="eyebrow">Best hand at the table wins</p>
+  <h1>Stone, Paper, Scissors</h1>
+  <p class="sub">Pick your hand. The table settles the rest.</p>
+
+  <div class="scoreboard">
+    <div class="score-block">
+      <div class="score-label">You</div>
+      <div class="tally" id="tallyYou"></div>
+    </div>
+    <div class="score-divider"></div>
+    <div class="score-block">
+      <div class="score-label">Ties</div>
+      <div class="tally" id="tallyTie"></div>
+    </div>
+    <div class="score-divider"></div>
+    <div class="score-block">
+      <div class="score-label">Table</div>
+      <div class="tally" id="tallyCpu"></div>
+    </div>
+  </div>
+
+  <div class="arena" id="arena">
+    <div class="fighter you" id="fighterYou">
+      <svg id="iconYou" viewBox="0 0 64 64"></svg>
+    </div>
+    <span class="vs">vs</span>
+    <div class="fighter cpu" id="fighterCpu">
+      <svg id="iconCpu" viewBox="0 0 64 64"></svg>
+    </div>
+  </div>
+
+  <p class="result-line" id="resultLine">Make your move.</p>
+
+  <div class="choices" id="choices">
+    <div class="choice-wrap">
+      <button class="choice-btn stone" data-choice="stone" aria-label="Stone">
+        <svg viewBox="0 0 64 64">
+          <path d="M10 40 Q8 26 24 20 Q34 12 46 18 Q58 22 56 36 Q58 48 46 50 L18 50 Q10 48 10 40 Z" fill="#4b525c"/>
+          <path d="M18 26 Q28 22 38 24" stroke="#3a4048" stroke-width="2" fill="none" opacity="0.6"/>
+          <path d="M16 36 Q26 34 34 37" stroke="#3a4048" stroke-width="2" fill="none" opacity="0.5"/>
+          <path d="M24 44 Q34 43 42 45" stroke="#5c6570" stroke-width="2" fill="none" opacity="0.5"/>
+        </svg>
+      </button>
+      <span class="choice-label">Stone</span>
+    </div>
+    <div class="choice-wrap">
+      <button class="choice-btn paper" data-choice="paper" aria-label="Paper">
+        <svg viewBox="0 0 64 64">
+          <path d="M14 8 H42 L50 16 V56 H14 Z" fill="#faf3e6" stroke="#c9bb9c" stroke-width="1.5"/>
+          <path d="M42 8 V16 H50 Z" fill="#e3d7bb"/>
+          <line x1="20" y1="26" x2="44" y2="26" stroke="#c9bb9c" stroke-width="1.5"/>
+          <line x1="20" y1="34" x2="44" y2="34" stroke="#c9bb9c" stroke-width="1.5"/>
+          <line x1="20" y1="42" x2="38" y2="42" stroke="#c9bb9c" stroke-width="1.5"/>
+        </svg>
+      </button>
+      <span class="choice-label">Paper</span>
+    </div>
+    <div class="choice-wrap">
+      <button class="choice-btn scissors" data-choice="scissors" aria-label="Scissors">
+        <svg viewBox="0 0 64 64">
+          <circle cx="16" cy="46" r="7" fill="none" stroke="#3a2f0d" stroke-width="3.5"/>
+          <circle cx="16" cy="18" r="7" fill="none" stroke="#3a2f0d" stroke-width="3.5"/>
+          <path d="M22 22 L52 50" stroke="#3a2f0d" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M22 42 L52 14" stroke="#3a2f0d" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <span class="choice-label">Scissors</span>
+    </div>
+  </div>
+
+  <div style="min-height:44px;">
+    <button class="replay" id="replayBtn" style="display:none;">Play again</button>
+  </div>
+</div>
+
+<script src="script.js">
+ 
+</script>
+
+</body>
+</html>
